@@ -1,0 +1,26 @@
+{
+    "configuracion": {
+        "tema": "oscuro",
+        "idioma": "español",
+        "notificaciones": {
+            "email": true,
+            "sms": false,
+            "push": true
+        },
+        "usuario": {
+            "nombre": "usuario123",
+            "edad": 30,
+            "pais": "España"
+        },
+        "preferencias": {
+            "volumen": 75,
+            "resolucion": "1080p",
+            "modo_ahorro": false
+        },
+        "seguridad": {
+            "autenticacion_doble": true,
+            "historial_contraseñas": 5
+        }
+    }
+}
+

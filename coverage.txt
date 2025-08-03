@@ -1,0 +1,11 @@
+Generating output.
+Processing file /home/aurean/.conan2/p/b/unity7df2d514cc1ec/p/include/unity/unity.h
+Processing file lib/cd/cd.c
+Processing file lib/clear/clear.c
+Processing file lib/exit/exit.c
+Processing file tests/unit/test_shell.c
+Writing directory view page.
+Overall coverage rate:
+  lines......: 33.8% (51 of 151 lines)
+  functions..: 52.6% (10 of 19 functions)
+
